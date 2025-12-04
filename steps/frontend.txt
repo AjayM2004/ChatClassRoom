@@ -1,0 +1,2 @@
+step 1 : cd frontend
+strp 2 : npm create vite@latest .
